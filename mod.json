@@ -1,0 +1,30 @@
+{
+  "geode": "5.9.0",
+  "gd": {
+    "win": "2.2081",
+    "android": "2.2081"
+  },
+  "id": "chatgpt.autodecoratorpro",
+  "name": "AutoDecoratorPro",
+  "version": "v0.1.0",
+  "developer": "ChatGPT",
+  "description": "A 32-style decoration assistant for selected Geometry Dash editor objects.",
+  "settings": {
+    "style": {
+      "name": "Decoration style (0-31)",
+      "description": "Choose one of the 32 decoration presets.",
+      "type": "int",
+      "default": 0,
+      "min": 0,
+      "max": 31
+    },
+    "intensity": {
+      "name": "Decoration intensity",
+      "description": "Visual effect strength.",
+      "type": "float",
+      "default": 1.0,
+      "min": 0.2,
+      "max": 2.0
+    }
+  }
+}
