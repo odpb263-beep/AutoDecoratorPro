@@ -33,7 +33,7 @@ class $modify(AutoDecoratorEditorUI, EditorUI) {
         auto popup = StyleMenu::create();
 
         if (popup)
-            popup->show();
+            addChild(popup, 1001);
     }
 };
 
