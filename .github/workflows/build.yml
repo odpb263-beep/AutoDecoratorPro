@@ -42,5 +42,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: AutoDecoratorPro
-          path: ${{ steps.build.outputs.build-output }}git add .github/workflows/build.yml
+          path: ${{ steps.build.outputs.build-output }}
 
