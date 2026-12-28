@@ -1,4 +1,4 @@
-AutoDecoratorPro — 32 presets
+AutoDecoratorPro — 31 presets
 
 01. Glow
 02. Neon
@@ -31,4 +31,3 @@ AutoDecoratorPro — 32 presets
 29. Digital
 30. Futuristic
 31. Hell
-32. Ultimate

@@ -8,15 +8,15 @@
   "name": "AutoDecoratorPro",
   "version": "v0.1.0",
   "developer": "ChatGPT",
-  "description": "A 32-style decoration assistant for selected Geometry Dash editor objects.",
+  "description": "A 31-style decoration assistant for selected Geometry Dash editor objects.",
   "settings": {
     "style": {
       "name": "Decoration style (0-31)",
-      "description": "Choose one of the 32 decoration presets.",
+      "description": "Choose one of the 31 decoration presets.",
       "type": "int",
       "default": 0,
       "min": 0,
-      "max": 31
+      "max": 30
     },
     "intensity": {
       "name": "Decoration intensity",
