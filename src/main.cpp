@@ -8,17 +8,58 @@ class $modify(AutoDecoratorEditorUI, EditorUI) {
         if (!EditorUI::init(editorLayer))
             return false;
 
-        auto style = Mod::get()->getSettingValue<int64_t>("style");
-        auto intensity = Mod::get()->getSettingValue<double>("intensity");
+        auto winSize = CCDirector::sharedDirector()->getWinSize();
 
-        log::info("AutoDecoratorPro loaded!");
-        log::info("Selected style: {}", style);
-        log::info("Decoration intensity: {}", intensity);
+        auto label = CCLabelBMFont::create(
+            "AUTO DECOR",
+            "bigFont.fnt"
+        );
+
+        auto button = CCMenuItemLabel::create(
+            label,
+            this,
+            menu_selector(AutoDecoratorEditorUI::onAutoDecor)
+        );
+
+        button->setScale(0.55f);
+        button->setPosition(
+            CCPoint(winSize.width - 85.f, 55.f)
+        );
+
+        auto menu = CCMenu::create(button, nullptr);
+        menu->setPosition(CCPointZero);
+        this->addChild(menu, 1000);
+
+        log::info("AutoDecoratorPro: editor button created!");
 
         return true;
+    }
+
+    void onAutoDecor(CCObject*) {
+        unsigned int count = m_selectedObjects
+            ? m_selectedObjects->count()
+            : 0;
+
+        if (count == 0 && m_selectedObject)
+            count = 1;
+
+        std::string message;
+
+        if (count == 0) {
+            message = "Select objects in the editor first!";
+        } else {
+            message = "Selected objects: " + std::to_string(count)
+                + "\nAuto-decoration engine is being developed.";
+        }
+
+        FLAlertLayer::create(
+            "AutoDecoratorPro",
+            message.c_str(),
+            "OK"
+        )->show();
     }
 };
 
 $on_mod(Loaded) {
-    log::info("AutoDecoratorPro v0.2.0 loaded!");
+    log::info("AutoDecoratorPro loaded!");
 }
