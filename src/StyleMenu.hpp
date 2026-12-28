@@ -1,4 +1,5 @@
 #pragma once
+#include <Geode/ui/Popup.hpp>
 
 #include <Geode/Geode.hpp>
 
